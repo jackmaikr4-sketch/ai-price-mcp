@@ -1,0 +1,37 @@
+{
+  "name": "ai-price-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for live AI subscription, account & API price comparison (ChatGPT Plus/Pro, Codex, Claude Pro/Max, Gemini, SuperGrok, Cursor) powered by aibijia.top & aiprice.top.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "ai-price-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "glama.json",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-price",
+    "chatgpt-plus",
+    "claude-pro",
+    "gemini-pro",
+    "supergrok",
+    "cursor",
+    "codex"
+  ],
+  "homepage": "https://aiprice.top/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jackmaikr4-sketch/ai-price-mcp.git"
+  }
+}
