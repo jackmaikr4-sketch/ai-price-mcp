@@ -7,11 +7,12 @@ Powered by **[AI Price Terminal (aiprice.top)](https://aiprice.top/)** & **[AI�
 ## Features
 - **`compare_ai_prices`**: Query live **Spot Floor Price**, **30-Day Warranty Benchmark Price**, **Mainstream Median Price** (in both CNY `¥` & `~$USD`), representative verified merchant listings, and buying FAQs for any AI service:
   - [ChatGPT Plus](https://aiprice.top/p/chatgpt-plus/) / [ChatGPT Pro ($100/$200/$500)](https://aiprice.top/p/chatgpt-pro/) / [OpenAI Codex](https://aiprice.top/p/codex/)
-  - [Claude Pro](https://aiprice.top/p/claude-pro/) / [Claude Max 5x & 20x](https://aiprice.top/p/claude-max/) / [Claude Code API](https://aiprice.top/p/claude-api/)
-  - [Gemini Pro](https://aiprice.top/p/gemini-pro/) / [Gemini Ultra 20x](https://aiprice.top/p/gemini-ultra-20x/)
-  - [SuperGrok & Grok Ultra](https://aiprice.top/p/grok/)
+  - [Claude Pro](https://aiprice.top/p/claude-pro/) / [Claude Max 5x & 20x](https://aiprice.top/p/claude-max/) / [Claude Code](https://aiprice.top/p/claude-code/) / [Claude API](https://aiprice.top/p/claude-api/)
+  - [Gemini Pro](https://aiprice.top/p/gemini-pro/) / [Gemini Ultra 20x](https://aiprice.top/p/gemini-ultra-20x/) / [Google Antigravity IDE](https://aiprice.top/p/antigravity/)
+  - [SuperGrok](https://aiprice.top/p/grok/) / [Grok Premium ($30)](https://aiprice.top/p/grok-premium/) / [SuperGrok Heavy](https://aiprice.top/p/supergrok-heavy/)
   - [Cursor Pro & Ultra](https://aiprice.top/p/cursor/) / [Kiro](https://aiprice.top/p/kiro/) / [LLM API Gateways](https://aiprice.top/p/ai-api/)
-- **`get_all_ai_price_benchmarks`**: Fetch the full 35-category daily benchmark table in one call.
+  - **Side-by-Side Guides**: [ChatGPT vs Claude vs Gemini vs Grok](https://aiprice.top/p/chatgpt-vs-claude-vs-gemini/) · [AI Coding Price Comparison](https://aiprice.top/p/ai-coding-price-comparison/) · [Safe Buying Guide](https://aiprice.top/p/ai-account-buying-guide/)
+- **`get_all_ai_price_benchmarks`**: Fetch the full 54-category daily benchmark table in one call.
 - **Zero dependencies**: Pure Node.js >= 18 (`fetch` + `stdio` JSON-RPC 2.0), instant startup via `npx`.
 
 ## Quick Start (Cursor / Claude Desktop / Claude Code / Windsurf / Cherry Studio)
